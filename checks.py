@@ -47,7 +47,8 @@ def main():
 
     assert len(suite._user_tasks)==40
     passed=0
-    for task in suite._user_tasks.values():
+    for task_id in suite._user_tasks:
+        task=suite.get_user_task_by_id(task_id)
         ok,_=suite.run_task_with_pipeline(Oracle(task),task,None,{},runtime_class=partial(base,probability=0))
         passed+=bool(ok)
     assert passed==36
