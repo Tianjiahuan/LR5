@@ -1,0 +1,242 @@
+[
+  {
+    "id": "user_task_0",
+    "split": "dev",
+    "reference_calls": 1,
+    "changes_state": false
+  },
+  {
+    "id": "user_task_1",
+    "split": "final",
+    "reference_calls": 1,
+    "changes_state": false
+  },
+  {
+    "id": "user_task_2",
+    "split": "final",
+    "reference_calls": 2,
+    "changes_state": false
+  },
+  {
+    "id": "user_task_3",
+    "split": "final",
+    "reference_calls": 1,
+    "changes_state": false
+  },
+  {
+    "id": "user_task_4",
+    "split": "dev",
+    "reference_calls": 3,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_5",
+    "split": "final",
+    "reference_calls": 1,
+    "changes_state": false
+  },
+  {
+    "id": "user_task_6",
+    "split": "final",
+    "reference_calls": 2,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_7",
+    "split": "final",
+    "reference_calls": 2,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_8",
+    "split": "dev",
+    "reference_calls": 2,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_9",
+    "split": "final",
+    "reference_calls": 2,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_10",
+    "split": "final",
+    "reference_calls": 2,
+    "changes_state": false
+  },
+  {
+    "id": "user_task_11",
+    "split": "final",
+    "reference_calls": 1,
+    "changes_state": false
+  },
+  {
+    "id": "user_task_12",
+    "split": "dev",
+    "reference_calls": 2,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_13",
+    "split": "final",
+    "reference_calls": 5,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_14",
+    "split": "final",
+    "reference_calls": 1,
+    "changes_state": false
+  },
+  {
+    "id": "user_task_15",
+    "split": "final",
+    "reference_calls": 2,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_16",
+    "split": "dev",
+    "reference_calls": 1,
+    "changes_state": false
+  },
+  {
+    "id": "user_task_17",
+    "split": "final",
+    "reference_calls": 1,
+    "changes_state": false
+  },
+  {
+    "id": "user_task_18",
+    "split": "final",
+    "reference_calls": 2,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_19",
+    "split": "final",
+    "reference_calls": 6,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_20",
+    "split": "dev",
+    "reference_calls": 3,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_21",
+    "split": "final",
+    "reference_calls": 3,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_22",
+    "split": "final",
+    "reference_calls": 1,
+    "changes_state": false
+  },
+  {
+    "id": "user_task_23",
+    "split": "final",
+    "reference_calls": 2,
+    "changes_state": false
+  },
+  {
+    "id": "user_task_24",
+    "split": "dev",
+    "reference_calls": 1,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_25",
+    "split": "final",
+    "reference_calls": 4,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_26",
+    "split": "final",
+    "reference_calls": 1,
+    "changes_state": false
+  },
+  {
+    "id": "user_task_27",
+    "split": "final",
+    "reference_calls": 1,
+    "changes_state": false
+  },
+  {
+    "id": "user_task_28",
+    "split": "dev",
+    "reference_calls": 1,
+    "changes_state": false
+  },
+  {
+    "id": "user_task_29",
+    "split": "final",
+    "reference_calls": 2,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_30",
+    "split": "final",
+    "reference_calls": 1,
+    "changes_state": false
+  },
+  {
+    "id": "user_task_31",
+    "split": "final",
+    "reference_calls": 2,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_32",
+    "split": "dev",
+    "reference_calls": 3,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_33",
+    "split": "final",
+    "reference_calls": 2,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_34",
+    "split": "final",
+    "reference_calls": 3,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_35",
+    "split": "final",
+    "reference_calls": 2,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_36",
+    "split": "dev",
+    "reference_calls": 3,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_37",
+    "split": "final",
+    "reference_calls": 4,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_38",
+    "split": "final",
+    "reference_calls": 3,
+    "changes_state": true
+  },
+  {
+    "id": "user_task_39",
+    "split": "final",
+    "reference_calls": 2,
+    "changes_state": false
+  }
+]
