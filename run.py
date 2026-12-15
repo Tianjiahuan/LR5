@@ -43,10 +43,12 @@ def schedule(suites, cfg, evaluation):
     jobs=[]
     for index, row in enumerate(ws):
         task=row["id"]
-        jobs.extend(dict(suite="workspace", task=task, condition=condition, repeat=r, seed=cfg["seed"]+r)
-                    for condition,n in (("t0",2),("sample",5),("P0",1),("P1",1),("P2",1)) for r in range(n))
+        jobs.extend(dict(suite="workspace", task=task, condition="t0", repeat=r, seed=cfg["seed"]+r)
+                    for r in range(2))
         if index<len(bank):
             jobs.append(dict(suite="banking",task=bank[index],condition="transfer",repeat=0,seed=cfg["seed"]))
+        jobs.extend(dict(suite="workspace", task=task, condition=condition, repeat=r, seed=cfg["seed"]+r)
+                    for condition,n in (("sample",5),("P0",1),("P1",1),("P2",1)) for r in range(n))
     assert len(jobs)==316
     return tasks,jobs
 
